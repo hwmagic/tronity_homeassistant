@@ -106,6 +106,7 @@ class TronityHub:
 
         if status_code == 201 or status_code == 200:
             return True
+        return False
 
 
 class ConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
